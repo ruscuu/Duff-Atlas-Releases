@@ -121,6 +121,10 @@ DUFF ATLAS está diseñado como una **herramienta externa pasiva**:
 
 ## Registro de Cambios
 
+### v1.0.1
+- Simplificada la sección de tokens en **Configuración → General**: ahora solo muestra **UEX Corp App Token** con enlace directo **"Haz clic aquí para crear tu token ↗"** hacia `https://uexcorp.space/api/apps`.
+- Eliminados los campos técnicos innecesarios (`UEX Secret Key` y `UEX X-Client-Version`) y movida la configuración de servidor privado de la org dentro de un desplegable colapsado opcional para evitar confusiones.
+
 ### v1.0.0
 - Lanzamiento inicial completo de **DUFF ATLAS** para Windows x64 (**Setup NSIS** y **Portable**).
 - Integración en tiempo real con **UEX Corp API 2.0** (rutas con respaldo local, 236+ naves con variantes modulares como RSI Galaxy `64 / 656 / 720 SCU`, catálogo unificado de armas/armaduras/componentes) y **Star Citizen Wiki API v2** (planos completos con fotos y pasos).
